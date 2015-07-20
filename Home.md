@@ -1,11 +1,12 @@
 # RuiRuiQQ聊天机器人使用指南
 ## 本机器人的功能
-* 日常聊天
-* 天气查询
-* 百科查询
-* 城市信息查询
-* 汇率查询
-* 股市行情查询   
+* [日常聊天](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E8%81%8A%E5%A4%A9)
+* [添加语库](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E5%AD%A6%E4%B9%A0)
+* [天气查询](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E5%A4%A9%E6%B0%94%E6%9F%A5%E8%AF%A2)
+* [百科查询](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%99%BE%E7%A7%91%E6%9F%A5%E8%AF%A2)
+* [城市信息查询](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E5%9F%8E%E5%B8%82%E4%BF%A1%E6%81%AF%E6%9F%A5%E8%AF%A2)
+* [汇率查询](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E6%B1%87%E7%8E%87%E6%9F%A5%E8%AF%A2)
+* [股市行情查询](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E8%82%A1%E5%B8%82%E8%A1%8C%E6%83%85%E6%9F%A5%E8%AF%A2)   
 
 ## 本机器人的使用
 私聊或群聊均可，也可邀请其入群。详见各功能的说明。
