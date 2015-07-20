@@ -1,5 +1,5 @@
 # RuiRuiQQ聊天机器人使用指南-群内设置
-由于每个群使用本机器人的目的不同，本机器人特编写了群内设置模块。这些配置保存在词库服务器上，长期有效。  
+**由于每个群使用本机器人的目的不同，本机器人特编写了群内设置模块。**这些配置保存在词库服务器上，长期有效。  
 可以设置的开关包括：
 * [机器人总开关](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%80%BB%E5%BC%80%E5%85%B3)
 * [闲聊开关](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E9%97%B2%E8%81%8A%E5%BC%80%E5%85%B3)
