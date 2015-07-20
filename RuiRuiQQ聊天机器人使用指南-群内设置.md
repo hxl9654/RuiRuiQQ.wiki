@@ -1,16 +1,16 @@
 # RuiRuiQQ聊天机器人使用指南-群内设置
 由于每个群使用本机器人的目的不同，本机器人特编写了群内设置模块。这些配置保存在词库服务器上，长期有效。  
 可以设置的开关包括：
-* 机器人总开关
-* 汇率查询开关
-* 百科查询开关
-* 天气查询开关
-* 城市信息查询开关
-* 学习开关
-* 行情查询开关
-* 闲聊开关
-* 表情开关
-* 小黄鸡开关   
+* [机器人总开关](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%80%BB%E5%BC%80%E5%85%B3)
+* [汇率查询开关](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E6%B1%87%E7%8E%87%E6%9F%A5%E8%AF%A2%E5%BC%80%E5%85%B3)
+* [百科查询开关](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E7%99%BE%E7%A7%91%E6%9F%A5%E8%AF%A2%E5%BC%80%E5%85%B3)
+* [天气查询开关](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E5%A4%A9%E6%B0%94%E6%9F%A5%E8%AF%A2%E5%BC%80%E5%85%B3)
+* [城市信息查询开关](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E5%9F%8E%E5%B8%82%E4%BF%A1%E6%81%AF%E6%9F%A5%E8%AF%A2%E5%BC%80%E5%85%B3)
+* [学习开关](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E5%AD%A6%E4%B9%A0%E5%BC%80%E5%85%B3)
+* [行情查询开关](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E8%A1%8C%E6%83%85%E6%9F%A5%E8%AF%A2%E5%BC%80%E5%85%B3)
+* [闲聊开关](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E9%97%B2%E8%81%8A%E5%BC%80%E5%85%B3)
+* [表情开关](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E8%A1%A8%E6%83%85%E5%BC%80%E5%85%B3)
+* [小黄鸡开关](https://github.com/qwgg9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E5%B0%8F%E9%BB%84%E9%B8%A1%E5%BC%80%E5%85%B3)   
 
 ## 状态查询
 ### 语句
