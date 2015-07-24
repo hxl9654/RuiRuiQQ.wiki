@@ -1,5 +1,5 @@
-# RuiRuiQQ聊天机器人使用指南
-## 本机器人的功能
+# RuiRuiQQ聊天机器人使用指南 #
+## 本机器人的功能 ##
 * [日常聊天](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E8%81%8A%E5%A4%A9)
 * [添加语库](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E5%AD%A6%E4%B9%A0)
 * [天气查询](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E5%A4%A9%E6%B0%94%E6%9F%A5%E8%AF%A2)
@@ -9,10 +9,10 @@
 * [股市行情查询](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E8%82%A1%E5%B8%82%E8%A1%8C%E6%83%85%E6%9F%A5%E8%AF%A2)
 * [群内设置](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE)   
 
-## 本机器人的使用
+## 本机器人的使用 ##
 私聊或群聊均可，也可邀请其入群。详见各功能的说明。  
 **注意：新进的群默认没有启动机器人，需要群主或管理使用指令来启动。**  
-## 版权声明
+## 版权声明 ##
 本程序作者是何相龙，网站：<https://tec.hxlxz.com>。本程序采用[GPL v3许可证](https://github.com/hxl9654/RuiRuiQQ/blob/master/LICENSE)授权，源码获取地址：<https://github.com/hxl9654/RuiRuiQQ>。  
 > Copyright (C) \<2015\>  \<Xianglong He\>    
 This program is free software: you can redistribute it and/or modifyit under the terms of the GNU General Public License as published bythe Free Software Foundation, either version 3 of the License, or(at your option) any later version.   
@@ -24,7 +24,7 @@ This program is free software: you can redistribute it and/or modifyit under the
 > 你应该已经和程序一起收到一份GNU通用公共许可证的副本。   
 > （注：根据FSF的相关规定，只有英文原版许可证有法律效力，中文版本仅供参考）  
 
-## RuiRuiQQ聊天机器人使用许可条款
+## RuiRuiQQ聊天机器人使用许可条款 ##
 1. 本机器人源码使用[GPL v3许可证](https://github.com/hxl9654/RuiRuiQQ/blob/master/LICENSE)授权，对本机器人源码的任何使用必须遵守GPL v3许可证。  
 2. 使用本机器人，必须遵守中华人民共和国和您所处地区的法律法规和政策以及国际法的相关规定。  
 3. 禁止将本机器人用于以下行为   
