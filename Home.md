@@ -12,6 +12,7 @@
 ## 本机器人的使用 ##
 私聊或群聊均可，也可邀请其入群。详见各功能的说明。  
 **注意：新进的群默认没有启动机器人，需要群主或管理使用指令来启动。**  
+如果机器人在群里不能正常使用，且相应功能没有关闭，则可能是TX临时限制了机器人，只能等待恢复。  
 ## 版权声明 ##
 本程序作者是何相龙，网站：<https://tec.hxlxz.com>。本程序采用[GPL v3许可证](https://github.com/hxl9654/RuiRuiQQ/blob/master/LICENSE)授权，源码获取地址：<https://github.com/hxl9654/RuiRuiQQ>。  
 > Copyright (C) \<2015\>  \<Xianglong He\>    
