@@ -4,6 +4,7 @@
 * [添加语库](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E5%AD%A6%E4%B9%A0)
 * [天气查询](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E5%A4%A9%E6%B0%94%E6%9F%A5%E8%AF%A2)
 * [百科查询](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%99%BE%E7%A7%91%E6%9F%A5%E8%AF%A2)
+* [翻译](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BF%BB%E8%AF%91)   
 * [城市信息查询](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E5%9F%8E%E5%B8%82%E4%BF%A1%E6%81%AF%E6%9F%A5%E8%AF%A2)
 * [汇率查询](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E6%B1%87%E7%8E%87%E6%9F%A5%E8%AF%A2)
 * [股市行情查询](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E8%82%A1%E5%B8%82%E8%A1%8C%E6%83%85%E6%9F%A5%E8%AF%A2)
@@ -45,5 +46,6 @@ This program is free software: you can redistribute it and/or modifyit under the
     * 提交大量请求
     * 破译密码、渗透、注入
     * 其他可能造成服务器崩溃、数据损坏、服务不可用的恶意行为   
-5. 禁止进行其他正常人认为不合理的行为
-6. 以上规则修改权归作者所有，如有修改恕不另行通知。使用该机器人视为同意以上规则。
+5. 禁止进行其他正常人认为不合理的行为。  
+6. 请尊重机器人，禁止侮辱、色情等不文明内容。  
+7. 以上规则修改权归作者所有，如有修改恕不另行通知。使用该机器人视为同意以上规则。
