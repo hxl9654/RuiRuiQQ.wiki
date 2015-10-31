@@ -13,7 +13,7 @@
 * [行情查询开关](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E8%A1%8C%E6%83%85%E6%9F%A5%E8%AF%A2%E5%BC%80%E5%85%B3)    
 * [翻译开关](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E7%BF%BB%E8%AF%91%E5%BC%80%E5%85%B3)    
 
-**注意：新进的群默认没有启动机器人，需要群主或管理使用指令来启动。**  
+**注意：新进的群默认没有启动机器人，[需要群主或管理使用指令来启动](https://github.com/hxl9654/RuiRuiQQ/wiki/RuiRuiQQ%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E7%BE%A4%E5%86%85%E8%AE%BE%E7%BD%AE#%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%80%BB%E5%BC%80%E5%85%B3)。**  
 
 ## 权限   
 **除状态查询外，其他语句仅群主、群管理和机器人管理员发出才生效。**
